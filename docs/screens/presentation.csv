@@ -1,0 +1,688 @@
+"token","reason","status","seconds"
+45964063,"None","On-time Present",1.064534
+45964076,"None","On-time Present",1.081261
+45964089,"None","On-time Present",1.097937
+45964102,"None","On-time Present",1.114650
+45964115,"None","On-time Present",1.131357
+45964128,"None","On-time Present",1.148068
+45964141,"None","On-time Present",1.164776
+45964154,"None","On-time Present",1.181483
+45964169,"None","On-time Present",1.198190
+45964177,"None","On-time Present",1.214903
+45964185,"None","On-time Present",1.231609
+45964193,"None","On-time Present",1.248314
+45964201,"None","On-time Present",1.265023
+45964209,"None","On-time Present",1.281733
+45964216,"None","On-time Present",1.298441
+45964223,"None","On-time Present",1.315149
+45964230,"None","On-time Present",1.331857
+45964237,"None","On-time Present",1.348568
+45964251,"App Deadline Missed","Late Present",1.381984
+45964258,"Buffer Stuffing","Late Present",1.398695
+45964265,"Buffer Stuffing","Late Present",1.415397
+45964272,"Buffer Stuffing","Late Present",1.432117
+45964279,"Buffer Stuffing","Late Present",1.448819
+45964286,"Buffer Stuffing","Late Present",1.465527
+45964293,"Buffer Stuffing","Late Present",1.482234
+45964300,"Buffer Stuffing","Late Present",1.498938
+45964307,"Buffer Stuffing","Late Present",1.515649
+45964314,"Buffer Stuffing","Late Present",1.532359
+45964321,"Buffer Stuffing","Late Present",1.549068
+45964328,"Buffer Stuffing","Late Present",1.565775
+45964335,"Buffer Stuffing","Late Present",1.582492
+45964342,"Buffer Stuffing","Late Present",1.599203
+45964349,"Buffer Stuffing","Late Present",1.615903
+45964356,"Buffer Stuffing","Late Present",1.632610
+45964363,"Buffer Stuffing","Late Present",1.649315
+45964370,"Buffer Stuffing","Late Present",1.666033
+45964377,"Buffer Stuffing","Late Present",1.682755
+45964402,"None","On-time Present",1.716164
+45964415,"None","On-time Present",1.732864
+45964428,"None","On-time Present",1.749581
+45964441,"None","On-time Present",1.766279
+45964454,"None","On-time Present",1.782985
+45964467,"None","On-time Present",1.799699
+45964480,"None","On-time Present",1.816408
+45964493,"None","On-time Present",1.833111
+45964506,"None","On-time Present",1.849818
+45964513,"None","On-time Present",1.866526
+45964520,"None","On-time Present",1.883242
+45964527,"None","On-time Present",1.899942
+45964534,"None","On-time Present",1.916656
+45964541,"None","On-time Present",1.933363
+45964548,"None","On-time Present",1.950072
+45964555,"None","On-time Present",1.966778
+45964562,"None","On-time Present",1.983489
+45964569,"None","On-time Present",2.000203
+45964576,"None","On-time Present",2.016902
+45964583,"None","On-time Present",2.033607
+45964590,"None","On-time Present",2.050323
+45964597,"None","On-time Present",2.067027
+45964604,"None","On-time Present",2.083741
+45964611,"None","On-time Present",2.100446
+45964618,"None","On-time Present",2.117157
+45964625,"None","On-time Present",2.133867
+45964632,"None","On-time Present",2.150573
+45964639,"None","On-time Present",2.167285
+45964646,"None","On-time Present",2.183994
+45964653,"None","On-time Present",2.200701
+45964660,"None","On-time Present",2.217405
+45964667,"None","On-time Present",2.234111
+45964674,"None","On-time Present",2.250827
+45964681,"None","On-time Present",2.267531
+45964688,"None","On-time Present",2.284240
+45964695,"None","On-time Present",2.300951
+45964702,"None","On-time Present",2.317655
+45964709,"None","On-time Present",2.334365
+45964716,"None","On-time Present",2.351077
+45964723,"None","On-time Present",2.367784
+45964766,"None","On-time Present",2.451316
+45964779,"None","On-time Present",2.468036
+45964792,"None","On-time Present",2.484741
+45964805,"None","On-time Present",2.501439
+45964818,"None","On-time Present",2.518155
+45964831,"None","On-time Present",2.534865
+45964844,"None","On-time Present",2.551574
+45964857,"None","On-time Present",2.568280
+45964864,"None","On-time Present",2.584990
+45964871,"None","On-time Present",2.601696
+45964878,"None","On-time Present",2.618407
+45964885,"None","On-time Present",2.635113
+45964892,"None","On-time Present",2.651826
+45964899,"None","On-time Present",2.668532
+45964906,"None","On-time Present",2.685238
+45964913,"None","On-time Present",2.701973
+45964920,"None","On-time Present",2.718665
+45964927,"None","On-time Present",2.735363
+45964934,"None","On-time Present",2.752080
+45964948,"App Deadline Missed","Late Present",2.785490
+45964955,"Buffer Stuffing","Late Present",2.802200
+45964962,"Buffer Stuffing","Late Present",2.818905
+45964969,"Buffer Stuffing","Late Present",2.835612
+45964976,"Buffer Stuffing","Late Present",2.852326
+45964983,"Buffer Stuffing","Late Present",2.869041
+45964990,"Buffer Stuffing","Late Present",2.885747
+45964997,"Buffer Stuffing","Late Present",2.902450
+45965004,"Buffer Stuffing","Late Present",2.919164
+45965011,"Buffer Stuffing","Late Present",2.935866
+45965018,"Buffer Stuffing","Late Present",2.952573
+45965025,"Buffer Stuffing","Late Present",2.969283
+45965032,"Buffer Stuffing","Late Present",2.985988
+45965039,"Buffer Stuffing","Late Present",3.002700
+45965046,"Buffer Stuffing","Late Present",3.019404
+45965053,"Buffer Stuffing","Late Present",3.036115
+45965060,"Buffer Stuffing","Late Present",3.052823
+45965067,"Buffer Stuffing","Late Present",3.069533
+45965074,"Buffer Stuffing","Late Present",3.086239
+45965099,"None","On-time Present",3.119660
+45965112,"None","On-time Present",3.136369
+45965125,"None","On-time Present",3.153077
+45965138,"None","On-time Present",3.169786
+45965151,"None","On-time Present",3.186493
+45965164,"None","On-time Present",3.203204
+45965177,"None","On-time Present",3.219910
+45965190,"None","On-time Present",3.236622
+45965197,"None","On-time Present",3.253330
+45965204,"None","On-time Present",3.270037
+45965211,"None","On-time Present",3.286743
+45965218,"None","On-time Present",3.303451
+45965225,"None","On-time Present",3.320162
+45965232,"None","On-time Present",3.336867
+45965239,"None","On-time Present",3.353576
+45965246,"None","On-time Present",3.370288
+45965253,"None","On-time Present",3.386994
+45965260,"None","On-time Present",3.403702
+45965267,"None","On-time Present",3.420425
+45965274,"None","On-time Present",3.437126
+45965281,"None","On-time Present",3.453827
+45965288,"None","On-time Present",3.470535
+45965295,"None","On-time Present",3.487241
+45965302,"None","On-time Present",3.503952
+45965309,"None","On-time Present",3.520679
+45965316,"None","On-time Present",3.537369
+45965323,"None","On-time Present",3.554085
+45965330,"None","On-time Present",3.570798
+45965337,"None","On-time Present",3.587494
+45965344,"None","On-time Present",3.604206
+45965351,"None","On-time Present",3.620925
+45965358,"None","On-time Present",3.637618
+45965365,"None","On-time Present",3.654328
+45965372,"None","On-time Present",3.671068
+45965379,"None","On-time Present",3.687744
+45965386,"None","On-time Present",3.704451
+45965393,"None","On-time Present",3.721174
+45965424,"None","On-time Present",3.787994
+45965437,"None","On-time Present",3.804707
+45965450,"None","On-time Present",3.821446
+45965463,"None","On-time Present",3.838121
+45965476,"None","On-time Present",3.854833
+45965489,"None","On-time Present",3.871539
+45965502,"None","On-time Present",3.888249
+45965528,"App Deadline Missed","Late Present",3.921672
+45965535,"Buffer Stuffing","Late Present",3.938372
+45965542,"Buffer Stuffing","Late Present",3.955085
+45965549,"Buffer Stuffing","Late Present",3.971813
+45965556,"Buffer Stuffing","Late Present",3.988501
+45965563,"Buffer Stuffing","Late Present",4.005205
+45965570,"Buffer Stuffing","Late Present",4.021916
+45965577,"Buffer Stuffing","Late Present",4.038623
+45965584,"Buffer Stuffing","Late Present",4.055332
+45965591,"Buffer Stuffing","Late Present",4.072039
+45965598,"Buffer Stuffing","Late Present",4.088748
+45965605,"Buffer Stuffing","Late Present",4.105453
+45965612,"Buffer Stuffing","Late Present",4.122164
+45965619,"Buffer Stuffing","Late Present",4.138882
+45965626,"Buffer Stuffing","Late Present",4.155581
+45965633,"Buffer Stuffing","Late Present",4.172292
+45965640,"Buffer Stuffing","Late Present",4.188999
+45965647,"Buffer Stuffing","Late Present",4.205704
+45965654,"Buffer Stuffing","Late Present",4.222436
+45965661,"Buffer Stuffing","Late Present",4.239123
+45965668,"Buffer Stuffing","Late Present",4.255849
+45965675,"Buffer Stuffing","Late Present",4.272528
+45965682,"Buffer Stuffing","Late Present",4.289246
+45965689,"Buffer Stuffing","Late Present",4.305958
+45965696,"Buffer Stuffing","Late Present",4.322665
+45965703,"Buffer Stuffing","Late Present",4.339372
+45965710,"Buffer Stuffing","Late Present",4.356101
+45965717,"Buffer Stuffing","Late Present",4.372816
+45965742,"None","On-time Present",4.406209
+45965755,"None","On-time Present",4.422942
+45965768,"None","On-time Present",4.439628
+45965781,"None","On-time Present",4.456333
+45965794,"None","On-time Present",4.473043
+45965807,"None","On-time Present",4.489754
+45965833,"App Deadline Missed","Late Present",4.523174
+45965840,"Buffer Stuffing","Late Present",4.539875
+45965847,"Buffer Stuffing","Late Present",4.556582
+45965854,"Buffer Stuffing","Late Present",4.573294
+45965861,"Buffer Stuffing","Late Present",4.590005
+45965868,"Buffer Stuffing","Late Present",4.606712
+45965875,"Buffer Stuffing","Late Present",4.623419
+45965882,"Buffer Stuffing","Late Present",4.640135
+45965889,"Buffer Stuffing","Late Present",4.656835
+45965896,"Buffer Stuffing","Late Present",4.673541
+45965903,"Buffer Stuffing","Late Present",4.690254
+45965910,"Buffer Stuffing","Late Present",4.706965
+45965917,"Buffer Stuffing","Late Present",4.723673
+45965924,"Buffer Stuffing","Late Present",4.740381
+45965931,"Buffer Stuffing","Late Present",4.757084
+45965938,"Buffer Stuffing","Late Present",4.773798
+45965945,"Buffer Stuffing","Late Present",4.790499
+45965952,"Buffer Stuffing","Late Present",4.807209
+45965959,"Buffer Stuffing","Late Present",4.823917
+45965966,"Buffer Stuffing","Late Present",4.840623
+45965973,"Buffer Stuffing","Late Present",4.857333
+45965980,"Buffer Stuffing","Late Present",4.874044
+45965987,"Buffer Stuffing","Late Present",4.890752
+45965994,"Buffer Stuffing","Late Present",4.907460
+45966001,"Buffer Stuffing","Late Present",4.924187
+45966008,"Buffer Stuffing","Late Present",4.940879
+45966015,"Buffer Stuffing","Late Present",4.957588
+45966022,"Buffer Stuffing","Late Present",4.974293
+45966029,"Buffer Stuffing","Late Present",4.991002
+45966036,"Buffer Stuffing","Late Present",5.007726
+45966043,"Buffer Stuffing","Late Present",5.024438
+45966074,"None","On-time Present",5.074543
+45966087,"None","On-time Present",5.091278
+45966100,"None","On-time Present",5.107962
+45966113,"None","On-time Present",5.124674
+45966126,"None","On-time Present",5.141383
+45966139,"None","On-time Present",5.158088
+45966165,"App Deadline Missed","Late Present",5.191502
+45966178,"Buffer Stuffing","Late Present",5.208212
+45966185,"Buffer Stuffing","Late Present",5.224920
+45966192,"Buffer Stuffing","Late Present",5.241634
+45966199,"Buffer Stuffing","Late Present",5.258342
+45966206,"Buffer Stuffing","Late Present",5.275045
+45966213,"Buffer Stuffing","Late Present",5.291752
+45966220,"Buffer Stuffing","Late Present",5.308468
+45966227,"Buffer Stuffing","Late Present",5.325169
+45966234,"Buffer Stuffing","Late Present",5.341879
+45966241,"Buffer Stuffing","Late Present",5.358584
+45966248,"Buffer Stuffing","Late Present",5.375294
+45966255,"Buffer Stuffing","Late Present",5.392004
+45966262,"Buffer Stuffing","Late Present",5.408715
+45966269,"Buffer Stuffing","Late Present",5.425421
+45966276,"Buffer Stuffing","Late Present",5.442131
+45966283,"Buffer Stuffing","Late Present",5.458843
+45966290,"Buffer Stuffing","Late Present",5.475547
+45966297,"Buffer Stuffing","Late Present",5.492282
+45966304,"Buffer Stuffing","Late Present",5.508962
+45966311,"Buffer Stuffing","Late Present",5.525671
+45966318,"Buffer Stuffing","Late Present",5.542387
+45966325,"Buffer Stuffing","Late Present",5.559090
+45966332,"Buffer Stuffing","Late Present",5.575797
+45966339,"Buffer Stuffing","Late Present",5.592531
+45966346,"Buffer Stuffing","Late Present",5.609216
+45966353,"Buffer Stuffing","Late Present",5.625943
+45966366,"None","On-time Present",5.642659
+45966379,"None","On-time Present",5.659365
+45966392,"None","On-time Present",5.676048
+45966405,"None","On-time Present",5.692754
+45966418,"None","On-time Present",5.709467
+45966431,"None","On-time Present",5.726173
+45966444,"None","On-time Present",5.742883
+45966457,"None","On-time Present",5.759596
+45966470,"None","On-time Present",5.776301
+45966484,"App Deadline Missed","Late Present",5.809722
+45966491,"Buffer Stuffing","Late Present",5.826429
+45966498,"Buffer Stuffing","Late Present",5.843131
+45966505,"Buffer Stuffing","Late Present",5.859848
+45966512,"Buffer Stuffing","Late Present",5.876551
+45966519,"Buffer Stuffing","Late Present",5.893258
+45966526,"Buffer Stuffing","Late Present",5.909971
+45966533,"Buffer Stuffing","Late Present",5.926674
+45966540,"Buffer Stuffing","Late Present",5.943385
+45966547,"Buffer Stuffing","Late Present",5.960092
+45966554,"Buffer Stuffing","Late Present",5.976802
+45966561,"Buffer Stuffing","Late Present",5.993512
+45966568,"Buffer Stuffing","Late Present",6.010236
+45966575,"Buffer Stuffing","Late Present",6.026926
+45966582,"Buffer Stuffing","Late Present",6.043636
+45966589,"Buffer Stuffing","Late Present",6.060344
+45966596,"Buffer Stuffing","Late Present",6.077052
+45966603,"Buffer Stuffing","Late Present",6.093759
+45966610,"Buffer Stuffing","Late Present",6.110466
+45966617,"Buffer Stuffing","Late Present",6.127181
+45966624,"Buffer Stuffing","Late Present",6.143883
+45966631,"Buffer Stuffing","Late Present",6.160596
+45966638,"Buffer Stuffing","Late Present",6.177300
+45966645,"Buffer Stuffing","Late Present",6.194014
+45966658,"Buffer Stuffing","Late Present",6.210729
+45966671,"Buffer Stuffing","Late Present",6.227428
+45966684,"Buffer Stuffing","Late Present",6.244134
+45966697,"Buffer Stuffing","Late Present",6.260844
+45966710,"Buffer Stuffing","Late Present",6.277557
+45966723,"Buffer Stuffing","Late Present",6.294261
+45966736,"Buffer Stuffing","Late Present",6.310977
+45966749,"Buffer Stuffing","Late Present",6.327681
+45966756,"Buffer Stuffing","Late Present",6.344390
+45966763,"Buffer Stuffing","Late Present",6.361099
+45966770,"Buffer Stuffing","Late Present",6.377803
+45966777,"Buffer Stuffing","Late Present",6.394508
+45966784,"Buffer Stuffing","Late Present",6.411218
+45966791,"Buffer Stuffing","Late Present",6.427927
+45966798,"Buffer Stuffing","Late Present",6.444640
+45966805,"Buffer Stuffing","Late Present",6.461344
+45966812,"Buffer Stuffing","Late Present",6.478053
+45966819,"Buffer Stuffing","Late Present",6.494767
+45966826,"Buffer Stuffing","Late Present",6.511467
+45966833,"Buffer Stuffing","Late Present",6.528184
+45966840,"Buffer Stuffing","Late Present",6.544888
+45966847,"Buffer Stuffing","Late Present",6.561593
+45966854,"Buffer Stuffing","Late Present",6.578303
+45966861,"Buffer Stuffing","Late Present",6.595014
+45966868,"Buffer Stuffing","Late Present",6.611718
+45966875,"Buffer Stuffing","Late Present",6.628431
+45966882,"Buffer Stuffing","Late Present",6.645139
+45966895,"Buffer Stuffing","Late Present",6.661849
+45966908,"Buffer Stuffing","Late Present",6.678558
+45966921,"Buffer Stuffing","Late Present",6.695266
+45966934,"Buffer Stuffing","Late Present",6.711970
+45966947,"Buffer Stuffing","Late Present",6.728686
+45966960,"Buffer Stuffing","Late Present",6.745392
+45966973,"Buffer Stuffing","Late Present",6.762095
+45966980,"Buffer Stuffing","Late Present",6.778803
+45966987,"Buffer Stuffing","Late Present",6.795511
+45966994,"Buffer Stuffing","Late Present",6.812220
+45967001,"Buffer Stuffing","Late Present",6.828933
+45967008,"Buffer Stuffing","Late Present",6.845645
+45967015,"Buffer Stuffing","Late Present",6.862356
+45967022,"Buffer Stuffing","Late Present",6.879060
+45967029,"Buffer Stuffing","Late Present",6.895763
+45967036,"Buffer Stuffing","Late Present",6.912472
+45967043,"Buffer Stuffing","Late Present",6.929183
+45967050,"Buffer Stuffing","Late Present",6.945886
+45967057,"Buffer Stuffing","Late Present",6.962595
+45967064,"Buffer Stuffing","Late Present",6.979311
+45967071,"Buffer Stuffing","Late Present",6.996019
+45967078,"Buffer Stuffing","Late Present",7.012724
+45967085,"Buffer Stuffing","Late Present",7.029432
+45967092,"Buffer Stuffing","Late Present",7.046135
+45967105,"Buffer Stuffing","Late Present",7.062845
+45967118,"Buffer Stuffing","Late Present",7.079561
+45967131,"Buffer Stuffing","Late Present",7.096270
+45967144,"Buffer Stuffing","Late Present",7.112978
+45967157,"Buffer Stuffing","Late Present",7.129685
+45967170,"Buffer Stuffing","Late Present",7.146396
+45967183,"Buffer Stuffing","Late Present",7.163097
+45967190,"Buffer Stuffing","Late Present",7.179806
+45967197,"Buffer Stuffing","Late Present",7.196513
+45967204,"Buffer Stuffing","Late Present",7.213226
+45967211,"Buffer Stuffing","Late Present",7.229931
+45967218,"Buffer Stuffing","Late Present",7.246638
+45967225,"Buffer Stuffing","Late Present",7.263350
+45967232,"Buffer Stuffing","Late Present",7.280064
+45967239,"Buffer Stuffing","Late Present",7.296761
+45967246,"Buffer Stuffing","Late Present",7.313477
+45967253,"Buffer Stuffing","Late Present",7.330187
+45967260,"Buffer Stuffing","Late Present",7.346893
+45967267,"Buffer Stuffing","Late Present",7.363600
+45967274,"Buffer Stuffing","Late Present",7.380312
+45967281,"Buffer Stuffing","Late Present",7.397015
+45967288,"Buffer Stuffing","Late Present",7.413724
+45967301,"Buffer Stuffing","Late Present",7.430431
+45967314,"Buffer Stuffing","Late Present",7.447141
+45967327,"Buffer Stuffing","Late Present",7.463848
+45967340,"Buffer Stuffing","Late Present",7.480558
+45967353,"Buffer Stuffing","Late Present",7.497267
+45967366,"Buffer Stuffing","Late Present",7.513978
+45967379,"Buffer Stuffing","Late Present",7.530681
+45967392,"Buffer Stuffing","Late Present",7.547395
+45967399,"Buffer Stuffing","Late Present",7.564102
+45967406,"Buffer Stuffing","Late Present",7.580807
+45967413,"Buffer Stuffing","Late Present",7.597522
+45967420,"Buffer Stuffing","Late Present",7.614230
+45967427,"Buffer Stuffing","Late Present",7.630933
+45967434,"Buffer Stuffing","Late Present",7.647649
+45967441,"Buffer Stuffing","Late Present",7.664349
+45967448,"Buffer Stuffing","Late Present",7.681060
+45967455,"Buffer Stuffing","Late Present",7.697771
+45967462,"Buffer Stuffing","Late Present",7.714472
+45967469,"Buffer Stuffing","Late Present",7.731183
+45967476,"Buffer Stuffing","Late Present",7.747896
+45967483,"Buffer Stuffing","Late Present",7.764598
+45967490,"Buffer Stuffing","Late Present",7.781324
+45967497,"Buffer Stuffing","Late Present",7.798013
+45967510,"Buffer Stuffing","Late Present",7.814747
+45967523,"Buffer Stuffing","Late Present",7.831455
+45967536,"Buffer Stuffing","Late Present",7.848146
+45967549,"Buffer Stuffing","Late Present",7.864859
+45967562,"Buffer Stuffing","Late Present",7.881569
+45967575,"Buffer Stuffing","Late Present",7.898269
+45967582,"Buffer Stuffing","Late Present",7.914975
+45967589,"Buffer Stuffing","Late Present",7.931684
+45967596,"Buffer Stuffing","Late Present",7.948392
+45967603,"Buffer Stuffing","Late Present",7.965106
+45967610,"Buffer Stuffing","Late Present",7.981809
+45967617,"Buffer Stuffing","Late Present",7.998523
+45967624,"Buffer Stuffing","Late Present",8.015232
+45967631,"Buffer Stuffing","Late Present",8.031939
+45967638,"Buffer Stuffing","Late Present",8.048644
+45967645,"Buffer Stuffing","Late Present",8.065353
+45967652,"Buffer Stuffing","Late Present",8.082052
+45967659,"Buffer Stuffing","Late Present",8.098773
+45967666,"Buffer Stuffing","Late Present",8.115483
+45967673,"Buffer Stuffing","Late Present",8.132188
+45967680,"Buffer Stuffing","Late Present",8.148895
+45967693,"Buffer Stuffing","Late Present",8.165608
+45967706,"Buffer Stuffing","Late Present",8.182311
+45967719,"Buffer Stuffing","Late Present",8.199020
+45967732,"Buffer Stuffing","Late Present",8.215725
+45967745,"Buffer Stuffing","Late Present",8.232446
+45967758,"Buffer Stuffing","Late Present",8.249145
+45967771,"Buffer Stuffing","Late Present",8.265851
+45967778,"Buffer Stuffing","Late Present",8.282562
+45967785,"Buffer Stuffing","Late Present",8.299270
+45967792,"Buffer Stuffing","Late Present",8.315998
+45967799,"Buffer Stuffing","Late Present",8.332685
+45967806,"Buffer Stuffing","Late Present",8.349395
+45967813,"Buffer Stuffing","Late Present",8.366110
+45967820,"Buffer Stuffing","Late Present",8.382813
+45967827,"Buffer Stuffing","Late Present",8.399521
+45967834,"Buffer Stuffing","Late Present",8.416234
+45967841,"Buffer Stuffing","Late Present",8.432935
+45967848,"Buffer Stuffing","Late Present",8.449656
+45967855,"Buffer Stuffing","Late Present",8.466363
+45967862,"Buffer Stuffing","Late Present",8.483063
+45967875,"Buffer Stuffing","Late Present",8.499777
+45967888,"Buffer Stuffing","Late Present",8.516479
+45967901,"Buffer Stuffing","Late Present",8.533188
+45967914,"Buffer Stuffing","Late Present",8.549896
+45967927,"Buffer Stuffing","Late Present",8.566604
+45967940,"Buffer Stuffing","Late Present",8.583313
+45967953,"Buffer Stuffing","Late Present",8.600020
+45967966,"Buffer Stuffing","Late Present",8.616730
+45967973,"Buffer Stuffing","Late Present",8.633440
+45967980,"Buffer Stuffing","Late Present",8.650159
+45967987,"Buffer Stuffing","Late Present",8.666860
+45967994,"Buffer Stuffing","Late Present",8.683569
+45968001,"Buffer Stuffing","Late Present",8.700275
+45968008,"Buffer Stuffing","Late Present",8.716988
+45968015,"Buffer Stuffing","Late Present",8.733689
+45968022,"Buffer Stuffing","Late Present",8.750396
+45968029,"Buffer Stuffing","Late Present",8.767110
+45968036,"Buffer Stuffing","Late Present",8.783821
+45968043,"Buffer Stuffing","Late Present",8.800524
+45968050,"Buffer Stuffing","Late Present",8.817238
+45968057,"Buffer Stuffing","Late Present",8.833940
+45968064,"Buffer Stuffing","Late Present",8.850654
+45968077,"Buffer Stuffing","Late Present",8.867362
+45968090,"Buffer Stuffing","Late Present",8.884068
+45968103,"Buffer Stuffing","Late Present",8.900774
+45968116,"Buffer Stuffing","Late Present",8.917479
+45968129,"Buffer Stuffing","Late Present",8.934191
+45968142,"Buffer Stuffing","Late Present",8.950897
+45968155,"Buffer Stuffing","Late Present",8.967608
+45968162,"Buffer Stuffing","Late Present",8.984320
+45968169,"Buffer Stuffing","Late Present",9.001022
+45968176,"Buffer Stuffing","Late Present",9.017736
+45968183,"Buffer Stuffing","Late Present",9.034440
+45968190,"Buffer Stuffing","Late Present",9.051154
+45968197,"Buffer Stuffing","Late Present",9.067854
+45968204,"Buffer Stuffing","Late Present",9.084583
+45968211,"Buffer Stuffing","Late Present",9.101300
+45968218,"Buffer Stuffing","Late Present",9.117989
+45968225,"Buffer Stuffing","Late Present",9.134694
+45968232,"Buffer Stuffing","Late Present",9.151422
+45968239,"Buffer Stuffing","Late Present",9.168119
+45968246,"Buffer Stuffing","Late Present",9.184816
+45968253,"Buffer Stuffing","Late Present",9.201553
+45968260,"Buffer Stuffing","Late Present",9.218235
+45968273,"Buffer Stuffing","Late Present",9.234941
+45968286,"None","On-time Present",9.251657
+45968311,"App Deadline Missed","Late Present",9.285070
+45968324,"Buffer Stuffing","Late Present",9.301798
+45968337,"Buffer Stuffing","Late Present",9.318482
+45968344,"Buffer Stuffing","Late Present",9.335197
+45968351,"Buffer Stuffing","Late Present",9.351901
+45968358,"Buffer Stuffing","Late Present",9.368617
+45968365,"Buffer Stuffing","Late Present",9.385345
+45968372,"Buffer Stuffing","Late Present",9.402025
+45968379,"Buffer Stuffing","Late Present",9.418734
+45968386,"Buffer Stuffing","Late Present",9.435442
+45968393,"Buffer Stuffing","Late Present",9.452154
+45968400,"Buffer Stuffing","Late Present",9.468859
+45968407,"Buffer Stuffing","Late Present",9.485571
+45968414,"Buffer Stuffing","Late Present",9.502281
+45968421,"Buffer Stuffing","Late Present",9.518984
+45968428,"Buffer Stuffing","Late Present",9.535701
+45968435,"Buffer Stuffing","Late Present",9.552406
+45968461,"App Deadline Missed","Late Present",9.585819
+45968474,"Buffer Stuffing","Late Present",9.602528
+45968487,"Buffer Stuffing","Late Present",9.619235
+45968500,"Buffer Stuffing","Late Present",9.635945
+45968513,"Buffer Stuffing","Late Present",9.652651
+45968526,"Buffer Stuffing","Late Present",9.669356
+45968533,"Buffer Stuffing","Late Present",9.686065
+45968540,"Buffer Stuffing","Late Present",9.702779
+45968547,"Buffer Stuffing","Late Present",9.719486
+45968554,"Buffer Stuffing","Late Present",9.736194
+45968561,"Buffer Stuffing","Late Present",9.752902
+45968568,"Buffer Stuffing","Late Present",9.769610
+45968575,"Buffer Stuffing","Late Present",9.786316
+45968582,"Buffer Stuffing","Late Present",9.803028
+45968589,"Buffer Stuffing","Late Present",9.819738
+45968596,"Buffer Stuffing","Late Present",9.836441
+45968603,"Buffer Stuffing","Late Present",9.853153
+45968610,"Buffer Stuffing","Late Present",9.869861
+45968617,"Buffer Stuffing","Late Present",9.886571
+45968624,"Buffer Stuffing","Late Present",9.903281
+45968637,"Buffer Stuffing","Late Present",9.920002
+45968675,"None","On-time Present",9.953407
+45968694,"None","On-time Present",9.970142
+45968713,"None","On-time Present",9.986822
+45968732,"None","On-time Present",10.003530
+45968751,"None","On-time Present",10.020261
+45968764,"None","On-time Present",10.036947
+45968771,"None","On-time Present",10.053653
+45968778,"None","On-time Present",10.070369
+45968785,"None","On-time Present",10.087072
+45968792,"None","On-time Present",10.103784
+45968799,"None","On-time Present",10.120486
+45968806,"None","On-time Present",10.137199
+45968813,"None","On-time Present",10.153905
+45968820,"None","On-time Present",10.170614
+45968827,"None","On-time Present",10.187324
+45968834,"None","On-time Present",10.204032
+45968841,"None","On-time Present",10.220741
+45968848,"None","On-time Present",10.237451
+45968855,"None","On-time Present",10.254155
+45968862,"None","On-time Present",10.270866
+45968869,"None","On-time Present",10.287575
+45968882,"None","On-time Present",10.304280
+45968895,"None","On-time Present",10.320991
+45968908,"None","On-time Present",10.337699
+45968921,"None","On-time Present",10.354403
+45968934,"None","On-time Present",10.371115
+45968960,"App Deadline Missed","Late Present",10.404539
+45968967,"Buffer Stuffing","Late Present",10.421242
+45968974,"Buffer Stuffing","Late Present",10.437951
+45968981,"Buffer Stuffing","Late Present",10.454661
+45968988,"Buffer Stuffing","Late Present",10.471364
+45968995,"Buffer Stuffing","Late Present",10.488074
+45968996,"Buffer Stuffing","Late Present",10.504788
+45969009,"App Deadline Missed","Late Present",10.538198
+45969016,"Buffer Stuffing","Late Present",10.554905
+45969023,"Buffer Stuffing","Late Present",10.571620
+45969030,"Buffer Stuffing","Late Present",10.588325
+45969037,"Buffer Stuffing","Late Present",10.605036
+45969044,"Buffer Stuffing","Late Present",10.621752
+45969051,"Buffer Stuffing","Late Present",10.638449
+45969058,"Buffer Stuffing","Late Present",10.655158
+45969071,"Buffer Stuffing","Late Present",10.671869
+45969084,"Buffer Stuffing","Late Present",10.688589
+45969097,"Buffer Stuffing","Late Present",10.705282
+45969110,"Buffer Stuffing","Late Present",10.722002
+45969123,"Buffer Stuffing","Late Present",10.738700
+45969136,"Buffer Stuffing","Late Present",10.755409
+45969143,"Buffer Stuffing","Late Present",10.772118
+45969150,"Buffer Stuffing","Late Present",10.788825
+45969157,"Buffer Stuffing","Late Present",10.805536
+45969164,"Buffer Stuffing","Late Present",10.822243
+45969171,"Buffer Stuffing","Late Present",10.838952
+45969178,"Buffer Stuffing","Late Present",10.855664
+45969185,"Buffer Stuffing","Late Present",10.872370
+45969192,"Buffer Stuffing","Late Present",10.889083
+45969199,"Buffer Stuffing","Late Present",10.905791
+45969206,"Buffer Stuffing","Late Present",10.922495
+45969213,"Buffer Stuffing","Late Present",10.939203
+45969220,"Buffer Stuffing","Late Present",10.955915
+45969227,"Buffer Stuffing","Late Present",10.972618
+45969234,"Buffer Stuffing","Late Present",10.989329
+45969241,"Buffer Stuffing","Late Present",11.006044
+45969254,"Buffer Stuffing","Late Present",11.022742
+45969273,"Buffer Stuffing","Late Present",11.039453
+45969286,"Buffer Stuffing","Late Present",11.056161
+45969299,"Buffer Stuffing","Late Present",11.072875
+45969312,"Buffer Stuffing","Late Present",11.089582
+45969325,"Buffer Stuffing","Late Present",11.106283
+45969332,"Buffer Stuffing","Late Present",11.122992
+45969339,"Buffer Stuffing","Late Present",11.139708
+45969346,"Buffer Stuffing","Late Present",11.156409
+45969353,"Buffer Stuffing","Late Present",11.173118
+45969360,"Buffer Stuffing","Late Present",11.189825
+45969367,"Buffer Stuffing","Late Present",11.206533
+45969374,"Buffer Stuffing","Late Present",11.223243
+45969381,"Buffer Stuffing","Late Present",11.239955
+45969388,"Buffer Stuffing","Late Present",11.256661
+45969395,"Buffer Stuffing","Late Present",11.273369
+45969402,"Buffer Stuffing","Late Present",11.290073
+45969409,"Buffer Stuffing","Late Present",11.306786
+45969416,"Buffer Stuffing","Late Present",11.323492
+45969423,"Buffer Stuffing","Late Present",11.340237
+45969430,"Buffer Stuffing","Late Present",11.356909
+45969437,"Buffer Stuffing","Late Present",11.373621
+45969444,"Buffer Stuffing","Late Present",11.390330
+45969457,"Buffer Stuffing","Late Present",11.407033
+45969470,"Buffer Stuffing","Late Present",11.423746
+45969483,"Buffer Stuffing","Late Present",11.440454
+45969496,"Buffer Stuffing","Late Present",11.457158
+45969509,"Buffer Stuffing","Late Present",11.473869
+45969516,"Buffer Stuffing","Late Present",11.490583
+45969523,"Buffer Stuffing","Late Present",11.507288
+45969530,"Buffer Stuffing","Late Present",11.523992
+45969537,"Buffer Stuffing","Late Present",11.540701
+45969544,"Buffer Stuffing","Late Present",11.557409
+45969551,"Buffer Stuffing","Late Present",11.574119
+45969558,"Buffer Stuffing","Late Present",11.590848
+45969565,"Buffer Stuffing","Late Present",11.607541
+45969572,"Buffer Stuffing","Late Present",11.624242
+45969579,"Buffer Stuffing","Late Present",11.640958
+45969586,"Buffer Stuffing","Late Present",11.657657
+45969593,"Buffer Stuffing","Late Present",11.674391
+45969600,"Buffer Stuffing","Late Present",11.691111
+45969607,"Buffer Stuffing","Late Present",11.707788
+45969614,"Buffer Stuffing","Late Present",11.724494
+45969621,"Buffer Stuffing","Late Present",11.741222
+45969634,"Buffer Stuffing","Late Present",11.757914
+45969647,"Buffer Stuffing","Late Present",11.774650
+45969660,"Buffer Stuffing","Late Present",11.791360
+45969673,"Buffer Stuffing","Late Present",11.808058
+45969686,"Buffer Stuffing","Late Present",11.824747
+45969699,"Buffer Stuffing","Late Present",11.841474
+45969712,"Buffer Stuffing","Late Present",11.858176
+45969719,"Buffer Stuffing","Late Present",11.874894
+45969726,"Buffer Stuffing","Late Present",11.891602
+45969733,"Buffer Stuffing","Late Present",11.908306
+45969740,"Buffer Stuffing","Late Present",11.925012
+45969747,"Buffer Stuffing","Late Present",11.941729
+45969754,"Buffer Stuffing","Late Present",11.958434
+45969761,"Buffer Stuffing","Late Present",11.975146
+45969768,"Buffer Stuffing","Late Present",11.991855
+45969775,"Buffer Stuffing","Late Present",12.008557
+45969782,"Buffer Stuffing","Late Present",12.025267
+45969789,"Buffer Stuffing","Late Present",12.041972
+45969796,"Buffer Stuffing","Late Present",12.058678
+45969803,"Buffer Stuffing","Late Present",12.075373
+45969810,"Buffer Stuffing","Late Present",12.092085
+45969817,"Buffer Stuffing","Late Present",12.108816
+45969830,"Buffer Stuffing","Late Present",12.125506
+45969843,"Buffer Stuffing","Late Present",12.142212
+45969856,"Buffer Stuffing","Late Present",12.158934
+45969869,"Buffer Stuffing","Late Present",12.175642
+45969882,"Buffer Stuffing","Late Present",12.192364
+45969895,"Buffer Stuffing","Late Present",12.209041
+45969908,"Buffer Stuffing","Late Present",12.225767
+45969915,"Buffer Stuffing","Late Present",12.242489
+45969922,"Buffer Stuffing","Late Present",12.259180
+45969929,"Buffer Stuffing","Late Present",12.275877
+45969936,"Buffer Stuffing","Late Present",12.292607
+45969943,"Buffer Stuffing","Late Present",12.309312
+45969950,"Buffer Stuffing","Late Present",12.326012
+45969957,"Buffer Stuffing","Late Present",12.342735
+45969964,"Buffer Stuffing","Late Present",12.359431
+45969971,"Buffer Stuffing","Late Present",12.376126
+45969978,"Buffer Stuffing","Late Present",12.392859
+45969985,"Buffer Stuffing","Late Present",12.409560
+45969992,"Buffer Stuffing","Late Present",12.426246
+45969999,"Buffer Stuffing","Late Present",12.442984
+45970006,"Buffer Stuffing","Late Present",12.459695
+45970013,"Buffer Stuffing","Late Present",12.476389
+45970020,"Buffer Stuffing","Late Present",12.493103
+45970027,"Buffer Stuffing","Late Present",12.509808
+45970034,"Buffer Stuffing","Late Present",12.526510
+45970041,"Buffer Stuffing","Late Present",12.543231
+45970048,"Buffer Stuffing","Late Present",12.559933
+45970055,"Buffer Stuffing","Late Present",12.576638
+45970062,"Buffer Stuffing","Late Present",12.593360
+45970069,"Buffer Stuffing","Late Present",12.610061
+45970076,"Buffer Stuffing","Late Present",12.626754
+45970083,"Buffer Stuffing","Late Present",12.643473
+45970090,"Buffer Stuffing","Late Present",12.660187
+45970097,"Buffer Stuffing","Late Present",12.676889
+45970104,"Buffer Stuffing","Late Present",12.693606
+45970111,"Buffer Stuffing","Late Present",12.710310
+45970118,"Buffer Stuffing","Late Present",12.727015
+45970125,"Buffer Stuffing","Late Present",12.743729
+45970132,"Buffer Stuffing","Late Present",12.760432
+45970139,"Buffer Stuffing","Late Present",12.777139
+45970146,"Buffer Stuffing","Late Present",12.793859
+45970153,"Buffer Stuffing","Late Present",12.810574
+45970160,"Buffer Stuffing","Late Present",12.827271
+45970167,"Buffer Stuffing","Late Present",12.843978
+45970180,"Buffer Stuffing","Late Present",12.860709
+45970193,"Buffer Stuffing","Late Present",12.877406
+45970206,"Buffer Stuffing","Late Present",12.894106
+45970219,"Buffer Stuffing","Late Present",12.910800

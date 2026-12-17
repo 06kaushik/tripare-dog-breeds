@@ -1,0 +1,63 @@
+Applications Memory Usage (in Kilobytes):
+Uptime: 155454572 Realtime: 262047447
+
+** MEMINFO in pid 19095 [com.pawatlas] **
+                   Pss  Private  Private     Swap      Rss     Heap     Heap     Heap
+                 Total    Dirty    Clean    Dirty    Total     Size    Alloc     Free
+                ------   ------   ------   ------   ------   ------   ------   ------
+  Native Heap    64294    64244        0        0    68360   111272    31614    75831
+  Dalvik Heap    11064    10944        0        0    18628    30756     6180    24576
+ Dalvik Other     3390     2596        0        0     4884                           
+        Stack     1496     1496        0        0     1504                           
+       Ashmem       11        0        0        0      628                           
+      Gfx dev     8212     8212        0        0     8212                           
+    Other dev        8        0        8        0      312                           
+     .so mmap    15154      192    10696        0    47576                           
+    .jar mmap     2593        0      528        0    39148                           
+    .apk mmap    18571      928    13240        0    28520                           
+    .ttf mmap      674        0      536        0      952                           
+    .dex mmap    13518       28    12816        0    14996                           
+    .oat mmap      434        0        0        0    12764                           
+    .art mmap     1949     1392       56        0    32232                           
+   Other mmap      491       32      320        0     1372                           
+   EGL mtrack    28980    28980        0        0    28980                           
+    GL mtrack      384      384        0        0      384                           
+      Unknown    25812    25808        0        0    26964                           
+        TOTAL   197035   145236    38200        0   336416   142028    37794   100407
+ 
+ App Summary
+                       Pss(KB)                        Rss(KB)
+                        ------                         ------
+           Java Heap:    12392                          50860
+         Native Heap:    64244                          68360
+                Code:    38984                         145552
+               Stack:     1496                           1504
+            Graphics:    37576                          37576
+       Private Other:    28744
+              System:    13599
+             Unknown:                                   32564
+ 
+           TOTAL PSS:   197035            TOTAL RSS:   336416      TOTAL SWAP (KB):        0
+ 
+ Objects
+               Views:      143         ViewRootImpl:        1
+         AppContexts:        5           Activities:        1
+              Assets:       22        AssetManagers:        0
+       Local Binders:       17        Proxy Binders:       51
+       Parcel memory:        9         Parcel count:       36
+    Death Recipients:        0             WebViews:        0
+ 
+ SQL
+         MEMORY_USED:     1468
+  PAGECACHE_OVERFLOW:     1394          MALLOC_SIZE:       46
+ 
+ DATABASES
+      pgsz     dbsz   Lookaside(b) cache hits cache misses cache size  Dbname
+PER CONNECTION STATS
+         4     1300             87   610    99     5  /data/user/0/com.pawatlas/databases/RKStorage
+POOL STATS
+     cache hits  cache misses    cache size  Dbname
+            610           100           710  /data/user/0/com.pawatlas/databases/RKStorage
+ 
+ Asset Allocations
+    : 1189K

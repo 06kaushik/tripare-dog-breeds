@@ -1,0 +1,14 @@
+appId: com.pawatlas
+---
+- launchApp
+- tapOn: "Search breeds"
+- inputText: "Monkey Terrier"
+- hideKeyboard
+- extendedWaitUntil:
+    visible: "Affenpinscher.*"
+    timeout: 60000
+- tapOn: "Affenpinscher.*"
+- tapOn: "Traits"
+- assertVisible: "Energy"
+- tapOn: "Gallery"
+- assertVisible: ".*Photo by.*"
